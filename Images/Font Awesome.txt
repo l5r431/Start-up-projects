@@ -1,0 +1,3 @@
+Font Awesome
+
+    <script src="https://kit.fontawesome.com/1dedf583a5.js" crossorigin="anonymous"></script>
